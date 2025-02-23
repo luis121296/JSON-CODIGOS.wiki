@@ -1,4 +1,5 @@
 # Scripts
+
 ## Medir W y kWh en 1 pinza
 ### Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
@@ -10,9 +11,8 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 ```
 
-#### En varias líneas para entender **(NO CARGAR ASÍ)**
 <details>
-  <summary>Ver JSON estructurado</summary>
+  <summary>En varias líneas para entender (NO CARGAR ASÍ)</summary>
 
   ```json
   {
@@ -124,8 +124,21 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
     ]
   }
 ```
-
 </details>
+
+
+
+### Enviado RavenSystem para 1 pinza
+https://discord.com/channels/594630635696553994/916674816852000838/1342255348337344542
+* Mide kWh cada hora gracias a la acción `"50"`.
+* Mide W cada 120 segundos (`"j":120`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
+* Aviso de sobrepotencia a 6.900 W (`"v":6900`) durante 300 segundos (`"d":300`).
+
+```json
+
+{"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,100]],"tt":[[50,-1,0],[49,0,0,-1,1]],"50":{"m":[[4],[2]]},"49":{"m":[[3]]}},"a":[{"0":{"r":[[15]]},"1":{"r":[[15,1]]},"b":[[4]],"es":[{"t":75,"cd":2,"n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[7,1],[7,-1]]}},{"v":6900}]},{"t":75,"n":3,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009},{"t":95,"h":[2,3,2]},{"t":95,"j":120,"h":[2,2,10]}]},{"t":5},{"h":0,"s":1,"d":300,"0":{"m":[[-1,1]]},"1":{"m":[[-1]]}}]}
+
+```
 
 
 
@@ -140,9 +153,8 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 ```
 
-#### En varias líneas para entender **(NO CARGAR ASÍ)**
 <details>
-  <summary>Ver JSON estructurado</summary>
+  <summary>En varias líneas para entender (NO CARGAR ASÍ)</summary>
 
   ```json
 {
@@ -254,10 +266,11 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
   ]
 }
 ```
-
 </details>
 
 
+
+***
 
 ## Medir W y kWh en 2 pinzas
 ### Para añadirlo a Casa
@@ -270,9 +283,8 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 
 ```
 
-#### En varias líneas para entender **(NO CARGAR ASÍ)**
 <details>
-  <summary>Ver JSON estructurado</summary>
+  <summary>En varias líneas para entender (NO CARGAR ASÍ)</summary>
 
   ```json
 {
@@ -394,8 +406,21 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
   ]
 }
 ```
-
 </details>
+
+
+
+### Enviado por RavenSystem para 2 pinzas
+https://discord.com/channels/594630635696553994/916674816852000838/1342823205932371978
+* Mide kWh cada hora gracias a la acción `"50"` (2 primeros `"t":95`).
+* Mide W cada 300 segundos (`"j":300`) (2 segundos `"t":95`). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`).
+* Aviso de sobrepotencia a 6.900 W (`"v":6900`) durante 300 segundos (`"i":300`) en la pinza 1.
+
+```json
+
+{"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,100]],"tt":[[50,-1,0]],"50":{"m":[[4],[5],[2],[3]]},"49":{"m":[[3]]}},"a":[{"0":{"r":[[15]]},"1":{"r":[[15,1]]},"b":[[4]],"es":[{"t":75,"cd":2,"n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[9,1],[9,-1]]}},{"v":6900}]},{"t":75,"n":3,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009},{"t":95,"h":[2,3,2]},{"t":95,"h":[3,3,2]},{"t":95,"j":300,"h":[2,2,4]},{"t":95,"j":300,"h":[3,2,4]}]},{"t":5},{"h":0,"s":1,"i":300,"0":{"m":[[-1,1]]},"1":{"m":[[-1]]}}]}
+
+```
 
 
 
@@ -410,9 +435,8 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 
 ```
 
-#### En varias líneas para entender **(NO CARGAR ASÍ)**
 <details>
-  <summary>Ver JSON estructurado</summary>
+  <summary>En varias líneas para entender (NO CARGAR ASÍ)</summary>
 
   ```json
 {
@@ -534,5 +558,4 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
   ]
 }
 ```
-
 </details>
