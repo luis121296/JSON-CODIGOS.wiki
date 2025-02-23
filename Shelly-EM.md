@@ -17,9 +17,9 @@ En varias líneas para entender **(NO CARGAR ASÍ)**
 
 
 ### Ajustado por mi 1 pinza
-* Mide kWh cada hora gracias a la acción ```"50"```.
-* Mide W cada 300 segundos (```"j":300```). Guarda en memoria las últimas 1000 lecturas (```"h":[ , ,10]```).
-* Aviso de sobrepotencia a 4200 W (```"v":4200```) durante 10 segundos (```"d":10```).
+* Mide kWh cada hora gracias a la acción `"50"`.
+* Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
+* Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"d":10`).
 
 ```json
 
@@ -39,9 +39,9 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 ```
 
 ### Ajustado por mi 2 pinzas
-* Mide kWh cada hora gracias a la acción ```"50"``` (2 primeros ```"t":95```).
-* Mide W cada 300 segundos (```"j":300```) (2 segundos ```"t":95```). Guarda en memoria las últimas 400 lecturas (```"h":[ , ,4]```).
-* Aviso de sobrepotencia a 4200 W (```"v":4200```) durante 10 segundos (```"i":10```) en la pinza 1.
+* Mide kWh cada hora gracias a la acción `"50"` (2 primeros `"t":95`).
+* Mide W cada 300 segundos (`"j":300`) (2 segundos `"t":95`). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`).
+* Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en la pinza 1.
 
 ```json
 
