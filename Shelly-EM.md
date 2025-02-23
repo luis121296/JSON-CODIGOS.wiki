@@ -143,6 +143,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 
 # Conectar
 ## Para flashear
-![](https://images.app.goo.gl/8Yyfee5S7vmKMfbC7)
+
+<img src="https://github.com/user-attachments/assets/b57752ae-f5b0-4215-b989-0050432d7032" alt="Descripción de la imagen" width="500">
 
 ## Instalación
