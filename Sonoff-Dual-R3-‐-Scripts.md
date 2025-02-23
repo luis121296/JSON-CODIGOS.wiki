@@ -43,6 +43,8 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-sw
 ### 🔴 Cargado en GitHub RavenSystem
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#window-covering
 * Protegidos contra sobretensión de 250 V `"v":250`.
+* Apertura: 18.3s `"o":18.3`.
+* Cierre: 14.8s `"c":14.8`.
 
 ```json
 
@@ -88,8 +90,10 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 
-### 🟢 Ajustado por mi para 2 pinzas
+### 🟢 Ajustado por mi
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
+* Apertura: 18.3s `"o":18.3`.
+* Cierre: 14.8s `"c":14.8`.
 
 ```json
 
