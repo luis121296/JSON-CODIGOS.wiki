@@ -6,5 +6,5 @@
 
 
 **Sonoff Dual R3**  
-Flashear  
-[Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3)
+[Sonoff Dual R3 - Flashear-e-instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Flashear-e-instalar)
+[Sonoff Dual R3 - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Scripts)
