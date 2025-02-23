@@ -1,7 +1,7 @@
 # Scripts
 
 ## Medir W y kWh en 1 pinza
-### Para añadirlo a Casa
+### 🔴 Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -128,7 +128,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 
 
-### Enviado RavenSystem para 1 pinza
+### 🔴 Enviado RavenSystem para 1 pinza
 https://discord.com/channels/594630635696553994/916674816852000838/1342255348337344542
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 120 segundos (`"j":120`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
@@ -142,7 +142,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342255348337
 
 
 
-### Ajustado por mi para 1 pinza
+### 🟢 Ajustado por mi para 1 pinza
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"d":10`).
@@ -273,7 +273,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342255348337
 ***
 
 ## Medir W y kWh en 2 pinzas
-### Para añadirlo a Casa
+### 🔴 Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1343161879303819325
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -410,7 +410,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 
 
 
-### Enviado por RavenSystem para 2 pinzas
+### 🔴 Enviado por RavenSystem para 2 pinzas
 https://discord.com/channels/594630635696553994/916674816852000838/1342823205932371978
 * Mide kWh cada hora gracias a la acción `"50"` (2 primeros `"t":95`). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 300 segundos (`"j":300`) (2 segundos `"t":95`). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`).
@@ -424,7 +424,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342823205932
 
 
 
-### Ajustado por mi para 2 pinzas
+### 🟢 Ajustado por mi para 2 pinzas
 * Mide kWh cada hora gracias a la acción `"50"` (2 primeros `"t":95`). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 300 segundos (`"j":300`) (2 segundos `"t":95`). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en la pinza 1.
@@ -564,7 +564,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342823205932
 
 ***
 
-## El que tiene RavenSystem
+## 🔴 El que tiene RavenSystem
 https://discord.com/channels/594630635696553994/916674816852000838/1342250606877868145
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 600 lecturas (`"h":[ , ,6]`) (25 días).
 * Aviso de sobrepotencia a 6.900 W (`"v":6900`) durante 300 segundos (`"d":300`) en la pinza 1.
