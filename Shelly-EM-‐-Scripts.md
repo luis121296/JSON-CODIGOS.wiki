@@ -1,6 +1,6 @@
 # Scripts
 ## Medir W y kWh en 1 pinza
-### Para añadirlo a _Casa_
+### Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -129,7 +129,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 
 
-### Ajustado por mi 1 pinza
+### Ajustado por mi para 1 pinza
 * Mide kWh cada hora gracias a la acción `"50"`.
 * Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"d":10`).
@@ -260,7 +260,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 
 ## Medir W y kWh en 2 pinzas
-### Para añadirlo a _“Casa”_
+### Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1343161879303819325
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -399,7 +399,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1343161879303
 
 
 
-### Ajustado por mi 2 pinzas
+### Ajustado por mi para 2 pinzas
 * Mide kWh cada hora gracias a la acción `"50"` (2 primeros `"t":95`).
 * Mide W cada 300 segundos (`"j":300`) (2 segundos `"t":95`). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en la pinza 1.
