@@ -1,6 +1,6 @@
 # Scripts
 ## Medir W y kWh en 1 pinza
-### Para añadirlo a _“Casa”_
+### Para añadirlo a _Casa_
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
