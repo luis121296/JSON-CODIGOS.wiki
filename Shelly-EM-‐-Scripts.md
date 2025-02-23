@@ -1,5 +1,3 @@
-# Scripts
-
 ## Medir W y kWh en 1 pinza
 ### 🔴 Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
