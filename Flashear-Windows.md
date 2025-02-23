@@ -6,6 +6,7 @@
    * espsecure.exe
    * esptool.exe
 2. Conectar el relé al ordenador. **Si no se ha conectado el GPIO0 -> GND, conectar mientras se pulsa el botón.**
+   * [Shelly](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar#conectar)
 3. Abrir el `cmd` y el directorio donde vamos a trabajar  
    ```bash
    cd C:\Users\lgonz\Desktop\HAA
