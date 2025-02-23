@@ -89,7 +89,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 ### 🟢 Ajustado por mi para 2 pinzas
-* Protegidos contra sobretensión de 255 V `"v":255`.
+* Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 
 ```json
 
