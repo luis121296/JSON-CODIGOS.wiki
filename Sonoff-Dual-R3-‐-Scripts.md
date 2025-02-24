@@ -108,7 +108,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 {"v":"a59d3290fb","d":10},
 {"v":"a5eadc94"}]}},
 "a":[
-{"t":45
+{"t":45,"vs":1
 ,"o":18.3
 ,"c":14.8
 ,"f":40
