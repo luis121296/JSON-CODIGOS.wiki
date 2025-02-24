@@ -6,7 +6,7 @@
 [Shelly EM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar)  
 [Shelly EM - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Scripts)
 
-**Shelly 1PM Mini Gen3**
+**Shelly 1PM Mini Gen3**  
 [Shelly 1PM Mini Gen3 ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-1PM-Mini-Gen3-%E2%80%90-Scripts)
 
 
