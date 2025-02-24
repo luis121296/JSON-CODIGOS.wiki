@@ -92,7 +92,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 ### 🟢 Ajustado por mi
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
-* Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`.
+* Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`).
 * Apertura: 18.3s `"o":18.3`.
 * Cierre: 14.8s `"c":14.8`.
 
