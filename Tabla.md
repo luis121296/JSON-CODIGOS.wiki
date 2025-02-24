@@ -8,8 +8,8 @@
   </thead>
   <tbody>
     <tr align="left" valign="middle" height="40">
-      <td>Dato 1A</td>
-      <td>Dato 1B</td>
+      <td>Shelly EM</td>
+      <td>[2 pinzas](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Scripts#-ajustado-por-mi-para-2-pinzas)</td>
       <td>Dato 1C</td>
     </tr>
     <tr align="left" valign="middle" height="40" bgcolor="#f2f2f2">
