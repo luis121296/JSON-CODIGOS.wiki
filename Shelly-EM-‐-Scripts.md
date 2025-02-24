@@ -126,7 +126,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342259296536
 
 
 
-### 🔴 Enviado RavenSystem para 1 pinza
+### 🔴 Enviado por RavenSystem para 1 pinza
 https://discord.com/channels/594630635696553994/916674816852000838/1342255348337344542
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 120 segundos (`"j":120`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
