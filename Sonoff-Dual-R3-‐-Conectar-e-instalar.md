@@ -1,4 +1,4 @@
-# Conectar flasheo
+## Conectar flasheo
 * TX0 -> RX
 * RX0 -> TX
 * 3V3 -> VCC (3,3V)
@@ -9,8 +9,7 @@
 
 ***
 
-# Instalar
-
+## Instalar
 ***Persiana***  
 <img src="https://github.com/user-attachments/assets/10d6b8ea-2c13-466b-90a9-8bb7631646e0" 
      alt="Descripción de la imagen" 
