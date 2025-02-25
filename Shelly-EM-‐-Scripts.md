@@ -1,4 +1,8 @@
 ## Medir W y kWh en 1 pinza
+
+<details>
+  <summary>Comprimido para facilitar</summary>
+
 ### 🔴 Para añadirlo a Casa
 https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
@@ -139,6 +143,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1342255348337
 ```json
 {"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,100]],"tt":[[50,-1,0],[49,0,0,-1,1]],"50":{"m":[[4],[2]]},"49":{"m":[[3]]}},"a":[{"0":{"r":[[15]]},"1":{"r":[[15,1]]},"b":[[4]],"es":[{"t":75,"cd":2,"n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[7,1],[7,-1]]}},{"v":6900}]},{"t":75,"n":3,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009},{"t":95,"h":[2,3,2]},{"t":95,"j":120,"h":[2,2,10]}]},{"t":5},{"h":0,"s":1,"d":300,"0":{"m":[[-1,1]]},"1":{"m":[[-1]]}}]}
 ```
+</details>
 </details>
 
 
