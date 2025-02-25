@@ -10,7 +10,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices
 ```
 
 <details>
-  <summary>En varias líneas para entender (NO CARGAR ASÍ)</summary>
+  <summary>En varias líneas para entender <b>(NO CARGAR ASÍ)<b></summary>
 
   ```json
   
