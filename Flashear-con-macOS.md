@@ -25,6 +25,8 @@
    ```bash
    python3 -m esptool flash_id
    ```
+**METER TABLA**
+
 4. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    python3 -m esptool read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
