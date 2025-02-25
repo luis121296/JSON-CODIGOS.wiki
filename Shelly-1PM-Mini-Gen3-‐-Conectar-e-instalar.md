@@ -1,6 +1,5 @@
 # Conectar flasheo
-
-
+Flashear por OTA. [Vídeo](https://youtu.be/06YHkRkwJE4?feature=shared).
 
 
 ***
