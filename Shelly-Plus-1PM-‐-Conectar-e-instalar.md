@@ -8,7 +8,7 @@
 ***Shelly Plus 1PM***  
 <img src="https://github.com/user-attachments/assets/2c74b36e-4a03-4de2-a75c-f1c36f5b78cf" 
      alt="Descripción de la imagen" 
-     width="200">
+     width="250">
 
 
 
@@ -18,4 +18,4 @@
 
 <img src="https://github.com/user-attachments/assets/509a4367-8541-48e4-ac9c-13bf9625de57" 
      alt="Descripción de la imagen" 
-     width="200">
+     width="250">
