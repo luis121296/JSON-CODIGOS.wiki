@@ -16,6 +16,8 @@
    ```bash
    esptool -p COM3 -b 460800 flash_id
    ```
+**METER TABLA**
+
 5. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    esptool -p COM3 read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
