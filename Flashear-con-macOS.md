@@ -1,35 +1,44 @@
 [Installation - RavenSystem](https://github.com/RavenSystem/esp-homekit-devices/wiki/installation)
 
-1. Instalar ESPTool en el ordenador: [Releases · espressif/esptool](https://github.com/espressif/esptool/releases)
-   * esp_rfc2217_server.exe
-   * espefuse.exe
-   * espsecure.exe
-   * esptool.exe
+1. Instalar ESPTool en el ordenador: [Install ESPTool on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/install-esptool-on-macos)
+   * Abrir el terminal para instalar Python3
+     ```bash
+     xcode-select --install
+     ```
+   * Actualiza pip (Python package manager) e instala ESPTool
+     ```bash
+     python3 -m pip install --upgrade pip
+     python3 -m pip install esptool
+     ```
+   * Ejecutar `esptool.py`
+     ```bash
+     python3 -m esptool
+     ```
+   * Actualiza ESPTool
+     ```bash
+     python3 -m pip install --upgrade esptool
+     ```
 2. Conectar el relé al ordenador. **Si no se ha conectado el GPIO0 -> GND, conectar mientras se pulsa el botón.**
    * [Shelly](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar#conectar)
    * [Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar#conectar)
-3. Abrir el `cmd` y el directorio donde vamos a trabajar  
+3. Identificar el chip
    ```bash
-   cd C:\Users\lgonz\Desktop\HAA
+   python3 -m esptool flash_id
    ```
-4. Identificar el chip **(Suponemos que está en COM3, que se identifica en** `Administrador de dispositivos - Puertos (COM y LPT)`)
+4. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
-   esptool -p COM3 -b 460800 flash_id
-   ```
-5. Hacer un backup del firmware actual **(Suponemos que tiene 4MB de memoria flash)**
-   ```bash
-   esptool -p COM3 read_flash 0x0 0x400000 **backup_NOMBRE**.bin
+   python3 -m esptool read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
 6. Flashear
    ```bash
-   esptool -p COM3 erase_flash
+   python3 -m esptool erase_flash
    ```
    * Si es chip ESP32, ESP32-C y ESP32-S
       ```bash
-      esptool -p COM3 -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32.bin
+      python3 -m esptool -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
       ```
    * Si es chip ESP8266
       ```bash
-      esptool -p COM3 -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dio 0x0 fullhaaboot.bin
+      python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
       ```
 7. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
 8. Entrar en http://192.168.4.1:4567.
