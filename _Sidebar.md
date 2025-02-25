@@ -1,6 +1,7 @@
 [Home](https://github.com/luis121296/JSON-CODIGOS/wiki)
 
-[Flashear Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-Windows)
+[Flashear con Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-Windows)
+[Flashear con macOS](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS)
 
 **Shelly EM**  
 [Shelly EM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar)  
