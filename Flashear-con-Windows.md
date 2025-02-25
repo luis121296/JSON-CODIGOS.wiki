@@ -16,16 +16,16 @@
    ```bash
    esptool -p COM3 -b 460800 flash_id
    ```
-5. Hacer un backup del firmware actual **(Suponemos que tiene 4MB de memoria flash)**
+5. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
-   esptool -p COM3 read_flash 0x0 0x400000 **backup_NOMBRE**.bin
+   esptool -p COM3 read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
 6. Flashear
    ```bash
    esptool -p COM3 erase_flash
    ```
    * Si es chip ESP32, ESP32-C y ESP32-S
       ```bash
-      esptool -p COM3 -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32.bin
+      esptool -p COM3 -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
       ```
    * Si es chip ESP8266
       ```bash
