@@ -1,4 +1,4 @@
-# Conectar flasheo
+## Conectar flasheo
 * U0TXD -> RX
 * U0RXD -> TX
 * +3.3_ESP -> VCC (3,3V)
@@ -14,7 +14,7 @@
 
 ***
 
-# Instalar
+## Instalar
 
 <img src="https://github.com/user-attachments/assets/7a802390-95e0-458f-9fd6-3bac806a90a5" 
      alt="Descripción de la imagen" 
