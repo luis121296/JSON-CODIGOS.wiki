@@ -1,5 +1,5 @@
 ## 2 interruptores
-### 🔴 Cargado en GitHub RavenSystem
+### 🔴 Cargado en GitHub RavenSystem para interruptores luz
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-switches
 * Protegidos contra sobretensión de 250 V `"v":250`.
 
@@ -39,7 +39,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-sw
 
 
 
-### 🟢 Ajustado por mi
+### 🟢 Ajustado por mi para interruptores luz
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 
 ```json
@@ -77,7 +77,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-sw
 ***
 
 ## Persiana con INTERRUPTORES
-### 🔴 Cargado en GitHub RavenSystem
+### 🔴 Cargado en GitHub RavenSystem para interruptores persiana
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#window-covering
 * Protegidos contra sobretensión de 250 V `"v":250`.
 * Apertura: 18.3s `"o":18.3`.
@@ -129,7 +129,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 
-### 🟢 Ajustado por mi
+### 🟢 Ajustado por mi para interruptores persiana
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 * Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`).
 * Apertura: 18.3s `"o":18.3`.
@@ -180,7 +180,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 ***
 
 ## Persiana con PULSADORES
-### 🔴 Cargado en GitHub RavenSystem
+### 🔴 Cargado en GitHub RavenSystem para pulsadores persiana
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#window-covering
 * Protegidos contra sobretensión de 250 V `"v":250`.
 * Apertura: 18.3s `"o":18.3`.
@@ -232,7 +232,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 
-### 🟢 Ajustado por mi
+### 🟢 Ajustado por mi para pulsadores persiana
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 * Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`).
 * Apertura: 18.3s `"o":18.3`.
