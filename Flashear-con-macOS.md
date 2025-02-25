@@ -28,7 +28,7 @@
 4. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    python3 -m esptool read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
-6. Flashear
+5. Flashear
    ```bash
    python3 -m esptool erase_flash
    ```
@@ -40,10 +40,10 @@
       ```bash
       python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
       ```
-7. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
-8. Entrar en http://192.168.4.1:4567.
-9. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
-10. Conectar a HomeKit.
+6. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
+7. Entrar en http://192.168.4.1:4567.
+8. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
+9. Conectar a HomeKit.
     ```bash
     02182017
     ```
