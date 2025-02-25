@@ -76,7 +76,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-sw
 
 ***
 
-## Persiana con INTERRUPTORES
+## Persiana con 2 INTERRUPTORES
 ### 🔴 Cargado en GitHub RavenSystem para interruptores persiana
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#window-covering
 * Protegidos contra sobretensión de 250 V `"v":250`.
@@ -179,7 +179,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 ***
 
-## Persiana con PULSADORES
+## Persiana con 2 PULSADORES
 ### 🔴 Cargado en GitHub RavenSystem para pulsadores persiana
 https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#window-covering
 * Protegidos contra sobretensión de 250 V `"v":250`.
