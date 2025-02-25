@@ -15,7 +15,6 @@
 ***
 
 ## Instalar
-
 <img src="https://github.com/user-attachments/assets/7a802390-95e0-458f-9fd6-3bac806a90a5" 
      alt="Descripción de la imagen" 
      width="300">
