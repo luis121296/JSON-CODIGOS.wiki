@@ -1,6 +1,6 @@
 [Home](https://github.com/luis121296/JSON-CODIGOS/wiki)
 
-[Flashear con Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-Windows)
+[Flashear con Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-Windows)  
 [Flashear con macOS](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS)
 
 **Shelly EM**  
