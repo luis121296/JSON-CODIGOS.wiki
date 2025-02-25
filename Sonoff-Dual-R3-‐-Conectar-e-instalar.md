@@ -1,9 +1,9 @@
 # Conectar flasheo
-* U0TXD -> RX
-* U0RXD -> TX
-* +3.3_ESP -> VCC (3,3V)
-* GPIO0 -> GND
-* GND -> GND (un mismo cable para los 2)
+* TX0 -> RX
+* RX0 -> TX
+* 3V3 -> VCC (3,3V)
+* L -> GND
+* Pulsar el botón mientras se enchufa
 
 
 
