@@ -1,3 +1,4 @@
+## Instalar HAA
 [Installation - RavenSystem](https://github.com/RavenSystem/esp-homekit-devices/wiki/installation)
 
 1. Instalar ESPTool en el ordenador: [Releases · espressif/esptool](https://github.com/espressif/esptool/releases)
@@ -43,3 +44,11 @@
     <img src="https://github.com/user-attachments/assets/3c995b07-c685-4687-aee9-f33332159f97" 
          alt="Descripción de la imagen" 
          width="200">
+
+
+## Instalar firmware original
+1. Repetir los pasos 1 a 3 anteriores
+2. Flashear
+   ```bash
+   esptool -p COM3 python3 -m esptool write_flash 0x0 **backup_NOMBRE**.bin
+   ```
