@@ -24,7 +24,7 @@
    * [Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar#conectar)
 
 ## Instalar HAA
-1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
+1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS#general)
 2. Identificar el chip
    ```bash
    python3 -m esptool flash_id
