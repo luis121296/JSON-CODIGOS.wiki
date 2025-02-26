@@ -24,16 +24,17 @@
    * [Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar#conectar)
 
 ## Instalar HAA
-1. Identificar el chip
+1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
+2. Identificar el chip
    ```bash
    python3 -m esptool flash_id
    ```
 **METER TABLA**
 
-2. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
+3. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    python3 -m esptool read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
-3. Flashear
+4. Flashear
    ```bash
    python3 -m esptool erase_flash
    ```
@@ -45,10 +46,10 @@
       ```bash
       python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
       ```
-4. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
-5. Entrar en http://192.168.4.1:4567.
-6. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
-7. Conectar a HomeKit.
+5. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
+6. Entrar en http://192.168.4.1:4567.
+7. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
+8. Conectar a HomeKit.
     ```bash
     02182017
     ```
@@ -58,7 +59,7 @@
 
 
 ## Instalar firmware original
-1. Realizar pasos 
+1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
 2. Flashear
    ```bash
    python3 -m esptool write_flash 0x0 **backup_NOMBRE**.bin
