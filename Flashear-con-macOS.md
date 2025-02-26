@@ -57,7 +57,6 @@
          alt="Descripción de la imagen" 
          width="200">
 
-
 ## Instalar firmware original
 1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
 2. Flashear
