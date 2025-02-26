@@ -48,7 +48,7 @@
          width="200">
 
 ## Instalar firmware original
-1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
+1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#general)
 2. Flashear
    ```bash
    esptool -p COM3 python3 -m esptool write_flash 0x0 **backup_NOMBRE**.bin
