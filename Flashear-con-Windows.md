@@ -1,4 +1,4 @@
-## Instalar HAA
+## General
 [Installation - RavenSystem](https://github.com/RavenSystem/esp-homekit-devices/wiki/installation)
 
 1. Instalar ESPTool en el ordenador: [Releases · espressif/esptool](https://github.com/espressif/esptool/releases)
@@ -9,20 +9,22 @@
 2. Conectar el relé al ordenador. **Si no se ha conectado el GPIO0 -> GND, conectar mientras se pulsa el botón.**
    * [Shelly](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar#conectar)
    * [Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar#conectar)
-3. Abrir el `cmd` y el directorio donde vamos a trabajar  
+
+## Instalar HAA
+1. Abrir el `cmd` y el directorio donde vamos a trabajar  
    ```bash
    cd C:\Users\lgonz\Desktop\HAA
    ```
-4. Identificar el chip **(Suponemos que está en COM3, que se identifica en** `Administrador de dispositivos - Puertos (COM y LPT)`)
+2. Identificar el chip **(Suponemos que está en COM3, que se identifica en** `Administrador de dispositivos - Puertos (COM y LPT)`)
    ```bash
    esptool -p COM3 -b 460800 flash_id
    ```
 **METER TABLA**
 
-5. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
+3. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    esptool -p COM3 read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
-6. Flashear
+4. Flashear
    ```bash
    esptool -p COM3 erase_flash
    ```
@@ -34,10 +36,10 @@
       ```bash
       esptool -p COM3 -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dio 0x0 fullhaaboot.bin
       ```
-7. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
-8. Entrar en http://192.168.4.1:4567.
-9. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
-10. Conectar a HomeKit.
+5. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
+6. Entrar en http://192.168.4.1:4567.
+7. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
+8. Conectar a HomeKit.
     ```bash
     02182017
     ```
@@ -45,9 +47,8 @@
          alt="Descripción de la imagen" 
          width="200">
 
-
 ## Instalar firmware original
-1. Repetir los pasos 1 a 3 anteriores
+1. Realizar pasos [General](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows#instalar-haa)
 2. Flashear
    ```bash
    esptool -p COM3 python3 -m esptool write_flash 0x0 **backup_NOMBRE**.bin
