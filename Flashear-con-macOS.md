@@ -1,3 +1,4 @@
+## General
 [Installation - RavenSystem](https://github.com/RavenSystem/esp-homekit-devices/wiki/installation)
 
 1. Instalar ESPTool en el ordenador: [Install ESPTool on macOS](https://github.com/RavenSystem/esp-homekit-devices/wiki/install-esptool-on-macos)
@@ -21,16 +22,18 @@
 2. Conectar el relé al ordenador. **Si no se ha conectado el GPIO0 -> GND, conectar mientras se pulsa el botón.**
    * [Shelly](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar#conectar)
    * [Sonoff Dual R3](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar#conectar)
-3. Identificar el chip
+
+## Instalar HAA
+1. Identificar el chip
    ```bash
    python3 -m esptool flash_id
    ```
 **METER TABLA**
 
-4. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
+2. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
    python3 -m esptool read_flash 0x0 0xN00000 **backup_NOMBRE**.bin
-5. Flashear
+3. Flashear
    ```bash
    python3 -m esptool erase_flash
    ```
@@ -42,13 +45,21 @@
       ```bash
       python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
       ```
-6. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
-7. Entrar en http://192.168.4.1:4567.
-8. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
-9. Conectar a HomeKit.
+4. Conectar al relé. Se crea una wifi `HAA-XXXXXX`.
+5. Entrar en http://192.168.4.1:4567.
+6. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
+7. Conectar a HomeKit.
     ```bash
     02182017
     ```
     <img src="https://github.com/user-attachments/assets/3c995b07-c685-4687-aee9-f33332159f97" 
          alt="Descripción de la imagen" 
          width="200">
+
+
+## Instalar firmware original
+1. Realizar pasos 
+2. Flashear
+   ```bash
+   python3 -m esptool write_flash 0x0 **backup_NOMBRE**.bin
+   ```
