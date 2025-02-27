@@ -1,6 +1,6 @@
 ## Controlar 1 interruptor
 ### 🟢 Cargado en GitHub RavenSystem
-https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices. 
+https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices  
 Interruptor externo.
 * Monitorización de potencia y temperatura.
 * Apagado automático cuando alcanza 75°C.
