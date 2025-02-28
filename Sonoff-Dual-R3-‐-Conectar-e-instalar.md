@@ -15,6 +15,10 @@
      alt="Descripción de la imagen" 
      width="500">
 
+<img src="https://github.com/user-attachments/assets/05fa68b6-7dce-44c9-82f4-1dabfe4f98ee" 
+     alt="Descripción de la imagen" 
+     width="500">
+
 ***Luces***  
 <img src="https://github.com/user-attachments/assets/7ee3ce99-7abd-4eca-8b4f-898e12c0e44f" 
      alt="Descripción de la imagen" 
