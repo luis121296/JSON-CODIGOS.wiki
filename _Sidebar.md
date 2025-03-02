@@ -5,6 +5,8 @@
 [Flashear con macOS](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS)  
 [Flashear por OTA](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-por-OTA)
 
+[Modo Setup](https://github.com/luis121296/JSON-CODIGOS/wiki/Modo-Setup)
+
 **Shelly EM**  
 [Shelly EM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar)  
 [Shelly EM - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Scripts)
