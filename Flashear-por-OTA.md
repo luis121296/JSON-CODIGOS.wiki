@@ -1,5 +1,6 @@
 ## Instalar HAA
-[RavenSystem - mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)
+[RavenSystem - mgos32toHAA](https://github.com/RavenSystem/mgos32toHAA)  
+[Vídeo](https://www.youtube.com/watch?v=06YHkRkwJE4)
 
 1. Descargar el archivo ZIP correspondiente ([dispositivos](https://github.com/RavenSystem/mgos32toHAA?tab=readme-ov-file#pre-requisites)) de [Releases](https://github.com/RavenSystem/mgos32toHAA/releases/tag/0.8.2).
 
