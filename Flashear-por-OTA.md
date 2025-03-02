@@ -3,24 +3,24 @@
 
 1. Descargar el archivo ZIP correspondiente ([dispositivos](https://github.com/RavenSystem/mgos32toHAA?tab=readme-ov-file#pre-requisites)) de [Releases](https://github.com/RavenSystem/mgos32toHAA/releases/tag/0.8.2).
 
-<table>
-  <thead>
-    <tr align="left" valign="middle" height="40">
-      <th width="200">Dispositivo</th>
-      <th width="120">Archivo ZIP</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr align="left" valign="middle" height="40">
-      <td>Shelly 1PM Mini Gen3</td>
-      <td>Mini1PMG3.zip</td>
-    </tr>
-    <tr align="left" valign="middle" height="40" bgcolor="#f2f2f2">
-      <td>Shelly 1 Mini Gen3</td>
-      <td>Mini1G3.zip</td>
-    </tr>
-  </tbody>
-</table>
+   <table>
+     <thead>
+       <tr align="left" valign="middle" height="40">
+         <th width="200">Dispositivo</th>
+         <th width="120">Archivo ZIP</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr align="left" valign="middle" height="40">
+         <td>Shelly 1PM Mini Gen3</td>
+         <td>Mini1PMG3.zip</td>
+       </tr>
+       <tr align="left" valign="middle" height="40" bgcolor="#f2f2f2">
+         <td>Shelly 1 Mini Gen3</td>
+         <td>Mini1G3.zip</td>
+       </tr>
+     </tbody>
+   </table>
 
 2. Conectar el relé a tensión.
 3. Conectar el ordenador utilizado a la red wifi del relé.
