@@ -46,7 +46,7 @@
       ```bash
       python3 -m esptool -b 115200 --before=default_reset --after=hard_reset write_flash -fs 1MB -fm dout 0x0 fullhaaboot.bin
       ```
-5. Conectar el relé a tensión. Se crea una wifi `HAA-XXXXXX`.
+5. Conectar el relé a tensión. Conectarse a la wifi `HAA-XXXXXX` creada.
 6. Entrar en http://192.168.4.1:4567.
 7. Configurar wifi y script y darle a `Save`. Se ve como va instalándose en `Registros HAA` en la app HAA Manager.
 8. Conectar a HomeKit.
