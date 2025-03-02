@@ -57,7 +57,10 @@
 ***
 
 ## Telefonillo
-[Ejemplo](https://discord.com/channels/594630635696553994/916674816852000838/1112753843374133318)
+* [Ejemplo 1](https://discord.com/channels/594630635696553994/916674816852000838/1112753843374133318)
+* [Ejemplo 2](https://discord.com/channels/594630635696553994/916674816852000838/1303273559459627159)
+* [Vídeo 1](https://youtu.be/neSPI6nEe4A?si=pNwdiV0J1vFSwDh2)
+* [Vídeo 2](https://youtu.be/sIazEarRobI?feature=shared)
 
 <table>
   <thead>
