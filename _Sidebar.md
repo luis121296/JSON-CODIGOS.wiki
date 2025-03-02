@@ -1,4 +1,5 @@
-[Home](https://github.com/luis121296/JSON-CODIGOS/wiki)
+[Home](https://github.com/luis121296/JSON-CODIGOS/wiki)  
+[Pendientes](https://github.com/luis121296/JSON-CODIGOS/wiki/Pendientes)
 
 [Flashear con Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows)  
 [Flashear con macOS](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS)
