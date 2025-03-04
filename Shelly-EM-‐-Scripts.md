@@ -25,7 +25,7 @@
 ENLACE DISCORD
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
-* Aviso de sobrepotencia a 6.900 W (`"v":6900`) durante 10 segundos (`"i":10`) en la pinza 1.
+* Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en la pinza 1.
 
 ```json
 
