@@ -23,7 +23,7 @@
 ## Instalar
 <img src="https://github.com/user-attachments/assets/7a802390-95e0-458f-9fd6-3bac806a90a5" 
      alt="Descripción de la imagen" 
-     width="350">
+     width="400">
 
 <img src="https://github.com/user-attachments/assets/08acd24c-7f54-439d-ad82-a0d3e4b2fd6f" 
      alt="Descripción de la imagen" 
