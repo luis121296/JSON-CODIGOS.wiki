@@ -10,6 +10,12 @@
      alt="Descripción de la imagen" 
      width="400">
 
+**Respuesta a `esptool -p COM3 -b 460800 flash_id`**
+
+```bash
+
+```
+
 
 
 ***
