@@ -29,6 +29,34 @@
    ```bash
    esptool -p COM3 erase_flash
    ```
+
+   <table>
+     <thead>
+       <tr align="left" valign="middle" height="40">
+         <th width="120">Chip</th>
+         <th width="100">Archivo</th>
+         <th width="200">Relé</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr align="left" valign="middle" height="40">
+         <td><a href="https://www.espressif.com/en/products/socs/esp8266">ESP8266</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot.bin">fullhaaboot.bin</a></td>
+         <td>Shelly EM Gen1</td>
+       </tr>
+       <tr align="left" valign="middle" height="40">
+         <td><a href="https://www.espressif.com/en/products/socs/esp32">ESP32</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32.bin">fullhaaboot_esp32.bin</a></td>
+         <td>Shelly Plus 1PM</td>
+       </tr>
+       <tr align="left" valign="middle" height="40" bgcolor="#f2f2f2">
+         <td><a href="https://www.espressif.com/en/products/socs/esp32-c3">ESP32 C3</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c3.bin">fullhaaboot_esp32c3.bin</a></td>
+         <td>Shelly EM Gen3</td>
+       </tr>
+     </tbody>
+   </table>
+
    * Si es chip ESP32, ESP32-C y ESP32-S
       ```bash
       esptool -p COM3 -b 460800 --before=default_reset --after=hard_reset write_flash -fs 2MB -fm dio 0x0 fullhaaboot_esp32....bin
