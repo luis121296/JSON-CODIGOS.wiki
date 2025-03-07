@@ -37,6 +37,8 @@ https://discord.com/channels/594630635696553994/916674816852000838/1346874287101
 
 `
 
+<details>
+
 
 
 ### 🟢 Enviado por RavenSystem para 1 pinza - mostrar sólo 1
