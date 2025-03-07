@@ -7,9 +7,9 @@
 
 [Modo Setup](https://github.com/luis121296/JSON-CODIGOS/wiki/Modo-Setup)
 
-**Shelly EM**  
-[Shelly EM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Conectar-e-instalar)  
-[Shelly EM - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-%E2%80%90-Scripts)
+**Shelly EM Gen1**  
+[Shelly EM Gen1 ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen1-%E2%80%90-Conectar-e-instalar)  
+[Shelly EM Gen1 - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen1-%E2%80%90-Scripts)
 
 **Shelly Plus 1PM**  
 [Shelly Plus 1PM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-1PM-%E2%80%90-Conectar-e-instalar)  
