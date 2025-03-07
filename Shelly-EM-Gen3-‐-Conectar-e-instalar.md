@@ -1,3 +1,17 @@
+## Conectar flasheo
+* U0TXD -> RX
+* U0RXD -> TX
+* +3.3_ESP -> VCC (3,3V)
+* GPIO0 -> GND
+* GND -> GND (un mismo cable para los 2)
+
+***Shelly EM Gen3***  
+<img src="https://github.com/user-attachments/assets/2c74b36e-4a03-4de2-a75c-f1c36f5b78cf" 
+     alt="Descripción de la imagen" 
+     width="300">
+
+**Respuesta a `esptool -p COM3 -b 460800 flash_id`**
+
 ```bash
 esptool.py v4.8.1
 Serial port COM3
@@ -17,18 +31,6 @@ Device: 4017
 Detected flash size: 8MB
 Hard resetting via RTS pin...
 ```
-
-## Conectar flasheo
-* U0TXD -> RX
-* U0RXD -> TX
-* +3.3_ESP -> VCC (3,3V)
-* GPIO0 -> GND
-* GND -> GND (un mismo cable para los 2)
-
-***Shelly EM Gen3***  
-<img src="https://github.com/user-attachments/assets/2c74b36e-4a03-4de2-a75c-f1c36f5b78cf" 
-     alt="Descripción de la imagen" 
-     width="300">
 
 
 
