@@ -1,6 +1,6 @@
 ## Guardar W y kWh en 1 pinza
 
-### 🔴 Añadir a Casa 1 pinza - muestra sólo 1
+### 🟢 Añadir a Casa 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1346874287101054977)
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -127,7 +127,7 @@
 ***
 
 ## Guardar W y kWh en 2 pinzas
-### 🔴 Añadir a Casa 2 pinzas
+### 🟢 Añadir a Casa 2 pinzas
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1343161879303819325)
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
