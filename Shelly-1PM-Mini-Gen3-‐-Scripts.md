@@ -1,6 +1,6 @@
 ## Controlar 1 interruptor
-### 🟢 Creado por RavenSystem
-https://discord.com/channels/594630635696553994/916674816852000838/1345157766251024415
+### 🟢 Cargado en relé
+[ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1345157766251024415)
 * Interruptor externo.
 * Monitorización de potencia y temperatura.
 * Apagado automático cuando alcanza 75°C.
@@ -47,12 +47,13 @@ https://discord.com/channels/594630635696553994/916674816852000838/1345157766251
 
 
 ***
+***
 
 <details>
   <summary><b>NO USADOS<b></summary>
 
 ### 🔴 Cargado en GitHub RavenSystem
-https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices
+[ENLACE GITHUB](https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices)
 * Interruptor externo.
 * Monitorización de potencia y temperatura.
 * Apagado automático cuando alcanza 75°C.
@@ -97,4 +98,5 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices
 
 
 
+***
 ***
