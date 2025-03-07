@@ -8,7 +8,7 @@
      <thead>
        <tr align="left" valign="middle" height="40">
          <th width="200">Dispositivo</th>
-         <th width="120">Archivo ZIP</th>
+         <th width="150">Archivo ZIP</th>
        </tr>
      </thead>
      <tbody>
