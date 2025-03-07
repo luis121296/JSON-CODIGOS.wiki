@@ -47,7 +47,7 @@ https://discord.com/channels/594630635696553994/916674816852000838/1346874287101
 ### 🟢 Enviado por RavenSystem para 1 pinza - mostrar sólo 1
 ENLACE DISCORD
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
-* Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
+* Mide W cada 300 segundos (`"j":300`) a los minutos múltiplos de 5 (hay un error que puede causar dobles lecturas (https://discord.com/channels/594630635696553994/916674816852000838/1347299516847493130)). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en la pinza 1.
 
 ```json
