@@ -47,7 +47,7 @@
   <summary><b>NO USADOS<b></summary>
 
 ### 🔴 Cargado en GitHub RavenSystem
-[ENLACE DISCORD](https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices)
+[ENLACE GITHUB](https://github.com/RavenSystem/esp-homekit-devices/wiki/shelly-devices)
 * Interruptor externo.
 * Monitorización de potencia y temperatura.
 * Apagado automático cuando alcanza 75°C.
