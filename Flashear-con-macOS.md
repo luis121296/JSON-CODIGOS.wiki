@@ -29,7 +29,33 @@
    ```bash
    python3 -m esptool flash_id
    ```
-**METER TABLA**
+
+   <table>
+     <thead>
+       <tr align="left" valign="middle" height="40">
+         <th width="120">Chip</th>
+         <th width="100">Archivo</th>
+         <th width="200">Relé</th>
+       </tr>
+     </thead>
+     <tbody>
+       <tr align="left" valign="middle" height="40">
+         <td><a href="https://www.espressif.com/en/products/socs/esp8266">ESP8266</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot.bin">fullhaaboot.bin</a></td>
+         <td>Shelly EM Gen1</td>
+       </tr>
+       <tr align="left" valign="middle" height="40">
+         <td><a href="https://www.espressif.com/en/products/socs/esp32">ESP32</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32.bin">fullhaaboot_esp32.bin</a></td>
+         <td>Shelly Plus 1PM</td>
+       </tr>
+       <tr align="left" valign="middle" height="40" bgcolor="#f2f2f2">
+         <td><a href="https://www.espressif.com/en/products/socs/esp32-c3">ESP32 C3</a></td>
+         <td><a href="https://github.com/RavenSystem/haa/releases/latest/download/fullhaaboot_esp32c3.bin">fullhaaboot_esp32c3.bin</a></td>
+         <td>Shelly EM Gen3</td>
+       </tr>
+     </tbody>
+   </table>
 
 3. Hacer un backup del firmware actual **(Suponemos que tiene `N`MB de memoria flash)**
    ```bash
