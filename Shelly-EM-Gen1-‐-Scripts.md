@@ -224,7 +224,7 @@
 
 
 
-### 🔴 El que tiene RavenSystem
+### 🔴 El que tiene RavenSystem en su casa
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1342250606877868145)
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 600 lecturas (`"h":[ , ,6]`) (25 días).
 * Aviso de sobrepotencia a 6.900 W (`"v":6900`) durante 300 segundos (`"d":300`) en la pinza 1.
