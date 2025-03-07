@@ -11,6 +11,10 @@
 [Shelly EM Gen1 ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen1-%E2%80%90-Conectar-e-instalar)  
 [Shelly EM Gen1 - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen1-%E2%80%90-Scripts)
 
+**Shelly EM Gen3**  
+[Shelly EM Gen3 ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen3-%E2%80%90-Conectar-e-instalar)  
+[Shelly EM Gen3 - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM-Gen3-%E2%80%90-Scripts)
+
 **Shelly Plus 1PM**  
 [Shelly Plus 1PM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-1PM-%E2%80%90-Conectar-e-instalar)  
 [Shelly Plus 1PM ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-1PM-%E2%80%90-Scripts)
