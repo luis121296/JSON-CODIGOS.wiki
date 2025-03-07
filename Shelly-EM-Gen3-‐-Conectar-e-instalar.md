@@ -17,3 +17,24 @@ Device: 4017
 Detected flash size: 8MB
 Hard resetting via RTS pin...
 ```
+
+## Conectar flasheo
+* U0TXD -> RX
+* U0RXD -> TX
+* +3.3_ESP -> VCC (3,3V)
+* GPIO0 -> GND
+* GND -> GND (un mismo cable para los 2)
+
+***Shelly Plus 1PM***  
+<img src="https://github.com/user-attachments/assets/2c74b36e-4a03-4de2-a75c-f1c36f5b78cf" 
+     alt="Descripción de la imagen" 
+     width="300">
+
+
+
+***
+
+## Instalar
+<img src="https://github.com/user-attachments/assets/245cbd67-0f69-4cd2-98a2-5e2c59f1ee6b" 
+     alt="Descripción de la imagen" 
+     width="300">
