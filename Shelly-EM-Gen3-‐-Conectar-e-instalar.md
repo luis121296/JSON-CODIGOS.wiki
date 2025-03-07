@@ -25,7 +25,7 @@ Hard resetting via RTS pin...
 * GPIO0 -> GND
 * GND -> GND (un mismo cable para los 2)
 
-***Shelly Plus 1PM***  
+***Shelly EM Gen3***  
 <img src="https://github.com/user-attachments/assets/2c74b36e-4a03-4de2-a75c-f1c36f5b78cf" 
      alt="Descripción de la imagen" 
      width="300">
