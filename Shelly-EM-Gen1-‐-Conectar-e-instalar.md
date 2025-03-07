@@ -5,7 +5,7 @@
 * GPIO0 -> GND
 * GND -> GND (un mismo cable para los 2)
 
-***Shelly EM***  
+***Shelly EM Gen1***  
 <img src="https://github.com/user-attachments/assets/b57752ae-f5b0-4215-b989-0050432d7032" 
      alt="Descripción de la imagen" 
      width="400">
