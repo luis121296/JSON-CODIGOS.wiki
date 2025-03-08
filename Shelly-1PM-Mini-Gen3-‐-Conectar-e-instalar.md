@@ -2,6 +2,7 @@
 [Flashear por OTA](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-por-OTA)
 
 
+
 ***
 
 ## Instalar
