@@ -1,5 +1,5 @@
 ## Conectar flasheo
-[Flashear por OTA](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-por-OTA).
+[Flashear por OTA](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-por-OTA)
 
 
 ***
