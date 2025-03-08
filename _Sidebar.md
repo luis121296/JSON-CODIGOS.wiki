@@ -23,6 +23,10 @@
 [Shelly 1PM Mini Gen3 ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-1PM-Mini-Gen3-%E2%80%90-Conectar-e-instalar)  
 [Shelly 1PM Mini Gen3 ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-1PM-Mini-Gen3-%E2%80%90-Scripts)
 
+**Shelly 1 Mini Gen3**  
+[Shelly 1 Mini Gen3 ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-1-Mini-Gen3-%E2%80%90-Conectar-e-instalar)  
+[Shelly 1 Mini Gen3 ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-1-Mini-Gen3-%E2%80%90-Scripts)
+
 **Sonoff Dual R3**  
 [Sonoff Dual R3 - Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Conectar-e-instalar)  
 [Sonoff Dual R3 - Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Sonoff-Dual-R3-%E2%80%90-Scripts)
