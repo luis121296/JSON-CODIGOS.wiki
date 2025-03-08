@@ -8,7 +8,11 @@
 ## Instalar
 ### Garaje
 * [Vídeo 1](https://www.youtube.com/watch?v=zApYJv_C_J8)
-* [Vídeo 2](https://youtu.be/GTNqJXTIOow?feature=shared)
+* [Vídeo 2](https://www.youtube.com/watch?v=GTNqJXTIOow)
+
+<img src="https://github.com/user-attachments/assets/fd32f762-0367-48f3-8b33-3c1748371913" 
+     alt="Descripción de la imagen" 
+     width="350">
 
 
 ### Interruptor
