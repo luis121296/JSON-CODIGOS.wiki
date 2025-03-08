@@ -29,7 +29,7 @@
 
 ## Garaje
 * [Vídeo 1](https://www.youtube.com/watch?v=zApYJv_C_J8)
-* [Vídeo 2](https://youtu.be/GTNqJXTIOow?feature=shared)
+* [Vídeo 2](https://www.youtube.com/watch?v=GTNqJXTIOow)
 
 <table>
   <thead>
