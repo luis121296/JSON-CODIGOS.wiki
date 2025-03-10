@@ -27,7 +27,7 @@
 ### 🟢 Cargado en relé
 [ENLACE DISCORD]()
 * Puerta garaje.
-* Apertura y cierre con el mismo botón del mando.
+* Apertura y cierre con el mismo botón del mando en 18 segundos (`"d":18`) (incluir sin decimales).
 * No puede pararse la apertura o cierre.
 * Si se le da al botón mientras se está cerrando, se abre. Si se le da mientras se está abriendo, no hace nada.
 * Interruptor virtual (se activa manualmente) para desactivar el interruptor de Casa e impedir aperturas accidentales, lo que no impide que los mandos funcionen.
