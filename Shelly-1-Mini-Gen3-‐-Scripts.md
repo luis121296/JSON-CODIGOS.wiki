@@ -4,6 +4,7 @@
 * Puerta garaje.
 * Apertura en 18 segundos (`"d":18`) (incluir sin decimales).
 * Cierre en 18 segundos (`"c":18`) (incluir sin decimales).
+* Si se vuelve a activar mientras se está cerrando, se abre (durante el tiempo `"d"`).
 * Interruptor virtual que se activa manualmente para bloquear la manipulación del accesorio `Garaje`. Debe estar apagado para poder actuar sobre `Garaje`.
 * Registro de aperturas y cierres (`"t":95`). Guarda en memoria las últimas 100 lecturas (`"h":[ , ,1]`).
   * 0: Abierta.
@@ -61,6 +62,7 @@
 * Puerta garaje.
 * Apertura en 18 segundos (`"d":18`) (incluir sin decimales).
 * Cierre en 18 segundos (`"c":18`) (incluir sin decimales).
+* Si se vuelve a activar mientras se está cerrando, se abre (durante el tiempo `"d"`).
 * Interruptor virtual que se activa manualmente para permitir la manipulación del accesorio `Garaje`. Debe estar encendido para poder actuar sobre `Garaje`.
 * Registro de aperturas y cierres (`"t":95`). Guarda en memoria las últimas 100 lecturas (`"h":[ , ,1]`).
   * 0: Abierta.
