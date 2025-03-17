@@ -1,6 +1,6 @@
 ## Guardar W y kWh en 1 pinza
 
-### 🟢 Añadir a Casa 1 pinza - muestra sólo 1
+### 🔴 Añadir a Casa 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1346874287101054977)
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -32,7 +32,7 @@
 
 
 
-### 🟢 Monitorizar 1 pinza - muestra sólo 1
+### 🔴 Monitorizar 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1346874287101054977)
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas).
 * Mide W cada 300 segundos (`"j":300`) a los minutos múltiplos de 5 (hay un error que puede causar dobles lecturas que se corregirá próximamente [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1347299516847493130)). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
