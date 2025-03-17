@@ -72,7 +72,7 @@
 <details>
   <summary><b>NO USADOS<b></summary>
 
-### 🔴 Añadir a Casa 1 pinza - muestra ambas
+### 🟢 Añadir a Casa 1 pinza - muestra ambas
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1342259296536100866)
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
@@ -91,7 +91,7 @@
 
 
 
-### 🔴 Monitorizar 1 pinza - muestra ambas
+### 🟢 Monitorizar 1 pinza - muestra ambas
 * Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) (8 días y 4 horas) o hasta que se reinicie el relé.
 * Mide W cada 300 segundos (`"j":300`). Guarda en memoria las últimas 1.000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"d":10`).
