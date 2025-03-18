@@ -1,6 +1,5 @@
 ## Controlar 1 interruptor
 ### 🟢 Cargado en relé 1
-[ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1345157766251024415)
 * Interruptor externo.
 * Monitorización de potencia y temperatura.
 * Apagado automático cuando alcanza 75°C.
