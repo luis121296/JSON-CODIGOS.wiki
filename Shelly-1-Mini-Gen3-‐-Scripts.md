@@ -57,6 +57,7 @@
 
 
 
+***
 ### 🟢 Opción 2
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1348624955725582336)
 * Puerta garaje.
