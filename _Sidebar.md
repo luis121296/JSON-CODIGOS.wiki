@@ -1,6 +1,9 @@
 [Home](https://github.com/luis121296/JSON-CODIGOS/wiki)  
 [Pendientes](https://github.com/luis121296/JSON-CODIGOS/wiki/Pendientes)
 
+[Shelly EM](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-EM)
+
+
 [Flashear con Windows](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-Windows)  
 [Flashear con macOS](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-con-macOS)  
 [Flashear por OTA](https://github.com/luis121296/JSON-CODIGOS/wiki/Flashear-por-OTA)
