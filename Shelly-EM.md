@@ -1,5 +1,9 @@
 ### Script Shelly EM Gen1 con 1 pinza corregido:
 https://discord.com/channels/594630635696553994/916674816852000838/1372891625579348048
+
+<details>
+  <summary><b>👉 Añadir a casa 1 pinza - muestra 1 pinza sin interruptor<b></summary>
+
 ```json
 {"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
@@ -24,6 +28,10 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372891625579
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
+<details>
+  <summary><b>👉 Operativo - Monitorizar 1 pinza - muestra 1 pinza sin interruptor<b></summary>
 
 ```json
 {"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
@@ -49,10 +57,16 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372891625579
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
 
 ***
 ### Script Shelly EM Gen1 con 2 pinzas:
 https://discord.com/channels/594630635696553994/916674816852000838/1372889426572611584
+
+<details>
+  <summary><b>👉 Añadir a casa 2 pinzas - muestra 2 pinzas sin interruptor<b></summary>
+
 ```json
 {"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
@@ -80,6 +94,10 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372889426572
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
+<details>
+  <summary><b>👉 Operativo - Monitorizar 2 pinzas - muestra 2 pinzas sin interruptor<b></summary>
 
 ```json
 {"c":{"io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
@@ -108,10 +126,16 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372889426572
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
 
 ***
 ### Script Shelly EM Gen3 con 1 pinza:
 https://discord.com/channels/594630635696553994/916674816852000838/1374038438034276493
+
+<details>
+  <summary><b>👉 Añadir a casa 1 pinza - muestra 1 pinza sin interruptor<b></summary>
+
 ```json
 {"c":{"io":[[[0,9],2],[[1],6,1],[[3],10,0,3]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":9,"b":[[1,5]],"ic":[[6,7,400]],"tt":[
 [50,-1,0],
@@ -137,6 +161,10 @@ https://discord.com/channels/594630635696553994/916674816852000838/1374038438034
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
+<details>
+  <summary><b>👉 Operativo - Monitorizar 1 pinza - muestra 1 pinza sin interruptor<b></summary>
 
 ```json
 {"c":{"io":[[[0,9],2],[[1],6,1],[[3],10,0,3]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":9,"b":[[1,5]],"ic":[[6,7,400]],"tt":[
@@ -163,10 +191,16 @@ https://discord.com/channels/594630635696553994/916674816852000838/1374038438034
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
 
 ***
 ### Script Shelly EM Gen3 con 2 pinzas:
 https://discord.com/channels/594630635696553994/916674816852000838/1372890225130471465
+
+<details>
+  <summary><b>👉 Añadir a casa 2 pinzas - muestra 2 pinzas sin interruptor<b></summary>
+
 ```json
 {"c":{"io":[[[0,9],2],[[1],6,1],[[3],10,0,3]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":9,"b":[[1,5]],"ic":[[6,7,400]],"tt":[
 [50,-1,0],
@@ -195,6 +229,10 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372890225130
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
+
+<details>
+  <summary><b>👉 Operativo - Monitorizar 2 pinzas - muestra 2 pinzas sin interruptor<b></summary>
 
 ```json
 {"c":{"io":[[[0,9],2],[[1],6,1],[[3],10,0,3]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":9,"b":[[1,5]],"ic":[[6,7,400]],"tt":[
@@ -224,3 +262,4 @@ https://discord.com/channels/594630635696553994/916674816852000838/1372890225130
 {"h":0,"s":1,"i":10,"0":{"m":[[1,1]]},"1":{"m":[[1]]}}
 ]}
 ```
+</details>
