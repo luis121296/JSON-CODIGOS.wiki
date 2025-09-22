@@ -2,6 +2,8 @@
 
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1374775224846778430)
+[Ajuste 1](https://discord.com/channels/594630635696553994/916674816852000838/1374671564024315986)
+[Ajuste 2](https://discord.com/channels/594630635696553994/916674816852000838/1374826787565211811)
 * Mide kWh cada hora gracias a la acción `"50"` (PRIMER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`) o hasta que se reinicie el relé.
 * Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 2000 lecturas (`"h":[ , ,20]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en cualquier pinza.
@@ -26,7 +28,7 @@
 [49,-1,55]
 ],"50":{"m":[[3],[2]]},"49":{"m":[[4]]}},"a":[
 {"t":5,"es":[
-{"t":75,"n":2,"dt":[0,56],"vf":0.0000303,"cf":0.0000117,"pf":0.006,"y2":[{"v":-10000,"r":1,"0":{"m":[[6,1],[6,-1]]}},{"v":4200}]},
+{"t":75,"n":3,"dt":[0,56],"vf":0.0000303,"cf":0.0000117,"pf":0.006,"y2":[{"v":-10000,"r":1,"0":{"m":[[6,1],[6,-1]]}},{"v":4200}]},
 {"t":95,"x":0,"h":[-1,3,1]},
 {"t":95,"x":0,"h":[-2,2,1]},
 {"t":22,"h":2,"n":5,"g":3,"j":10}
@@ -58,7 +60,7 @@
 [49,-1,55]
 ],"50":{"m":[[3],[2]]},"49":{"m":[[4]]}},"a":[
 {"t":5,"es":[
-{"t":75,"n":2,"dt":[0,56],"vf":0.0000303,"cf":0.0000117,"pf":0.006,"y2":[{"v":-10000,"r":1,"0":{"m":[[6,1],[6,-1]]}},{"v":4200}]},
+{"t":75,"n":3,"dt":[0,56],"vf":0.0000303,"cf":0.0000117,"pf":0.006,"y2":[{"v":-10000,"r":1,"0":{"m":[[6,1],[6,-1]]}},{"v":4200}]},
 {"t":95,"x":0,"h":[-1,3,4]},
 {"t":95,"x":0,"h":[-2,2,20]},
 {"t":22,"h":2,"n":5,"g":3,"j":10}
