@@ -1,7 +1,6 @@
 ## Guardar W y kWh en 1 pinza
 
 ### 🟢 Añadir a Casa 1 pinza - muestra sólo 1
-[ENLACE DISCORD]()
 * Limita lo que guarda en memoria porque si no da error porque no tiene DRAM suficiente para emparejarlo. Es un proceso que necesita mucha memoria. Cambiar luego por el deseado
 
 ```json
