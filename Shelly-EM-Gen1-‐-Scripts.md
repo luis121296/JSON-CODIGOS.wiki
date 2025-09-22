@@ -2,8 +2,8 @@
 
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372891625579348048)
-* Mide kWh cada hora gracias a la acción `"50"`. Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
-* Mide W cada en los múltiplos de 5. Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
+* Mide kWh cada hora gracias a la acción `"50"` (PRIMER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
+* Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en cualquier pinza.
 
 <details>
@@ -86,8 +86,8 @@
 ## Guardar W y kWh en 2 pinzas
 ### 🟢 Monitorizar 2 pinzas
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372889426572611584)
-* Mide kWh cada hora gracias a la acción `"50"` (PRIMER Y TERCER `"t":95`). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
-* Mide W cada en los múltiplos de 5 (SEGUNDO Y CUARTO `"t":95`). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
+* Mide kWh cada hora gracias a la acción `"50"` (PRIMER Y TERCER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
+* Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO Y CUARTO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en cualquier pinza.
 
 <details>
