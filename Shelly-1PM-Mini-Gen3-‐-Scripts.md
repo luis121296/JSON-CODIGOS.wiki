@@ -47,7 +47,7 @@
 
 
 ***
-### 🟢 Interruptor para 1 luz - incluye sensor de alguna ventana abierta
+### 🟢 Interruptor para 1 luz - con límites intensidad, tensión y potencia - incluye sensor de alguna ventana abierta
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/594637257785212947/1352991451352535136)
 * Interruptor externo.
 * Monitorización de potencia y temperatura.
