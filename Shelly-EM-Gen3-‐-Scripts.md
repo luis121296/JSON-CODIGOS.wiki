@@ -1,8 +1,8 @@
 ## Guardar W y kWh en 1 pinza
 
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1
-[ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1374775224846778430)
-[Ajuste 1](https://discord.com/channels/594630635696553994/916674816852000838/1374671564024315986)
+[ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1374775224846778430) |
+[Ajuste 1](https://discord.com/channels/594630635696553994/916674816852000838/1374671564024315986) |
 [Ajuste 2](https://discord.com/channels/594630635696553994/916674816852000838/1374826787565211811)
 * Mide kWh cada hora gracias a la acción `"50"` (PRIMER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 400 lecturas (`"h":[ , ,4]`) o hasta que se reinicie el relé.
 * Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 2000 lecturas (`"h":[ , ,20]`).
