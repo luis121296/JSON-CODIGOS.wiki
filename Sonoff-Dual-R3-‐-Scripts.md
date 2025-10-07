@@ -6,6 +6,9 @@
 * Apertura: 18.3s `"o":18.3`.
 * Cierre: 14.8s `"c":14.8`.
 
+<details>
+  <summary><b>👉 Script<b></summary>
+
 ```json
 {"c":{"cd":0.5,"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
 "r":[{"n":10,"s":38400,"p":2,"g":[25,26]}],"l":13,"b":[[0,5]],
@@ -45,6 +48,7 @@
 {"h":0,"s":1,"i":0.5,"0":{"m":[[-1,-1],[0,1]]}}
 ]}
 ```
+</details>
 
 
 
@@ -104,6 +108,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 ***
+***
 
 ## Persiana con 2 pulsadores
 
@@ -112,6 +117,9 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 * Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`).
 * Apertura: 18.3s `"o":18.3`.
 * Cierre: 14.8s `"c":14.8`.
+
+<details>
+  <summary><b>👉 Script<b></summary>
 
 ```json
 {"c":{"cd":0.5,"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
@@ -152,6 +160,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 {"h":0,"s":1,"i":0.5,"0":{"m":[[-1,-1],[0,1]]}}
 ]}
 ```
+</details>
 
 
 
@@ -210,6 +219,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 
 
 ***
+***
 
 ## 2 luces
 
@@ -217,6 +227,9 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 * Ve la otra habitación como un puente.
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 * Mantiene el servicio de medición visto. Si se quiere ocultar, incluir el `"h":2` aquí `{"t":75,"h":2,"n":4}` [**visibilidad**](https://github.com/RavenSystem/esp-homekit-devices/wiki/accessory-configuration#homekit-visibility).
+
+<details>
+  <summary><b>👉 Script<b></summary>
 
 ```json
 {"c":{"cd":0.5,"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],"r":[{"n":10,"s":38400,"p":2,"g":[25,26]}],"l":13,"b":[[0,5]],
@@ -247,13 +260,19 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 {"h":0,"s":1,"i":0.5,"0":{"m":[[-1,-1],[0,1]]}}
 ]}
 ```
+</details>
 
 
+
+***
 
 ### 🟢 Misma habitación - Ajustado por mi para interruptores luz
 [**ENLACE DISCORD**](https://discord.com/channels/594630635696553994/916674816852000838/1425085026252488856)
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 * Mantiene el servicio de medición visto. Si se quiere ocultar, incluir el `"h":2` aquí `{"t":75,"h":2,"n":4}` [**visibilidad**](https://github.com/RavenSystem/esp-homekit-devices/wiki/accessory-configuration#homekit-visibility).
+
+<details>
+  <summary><b>👉 Script<b></summary>
 
 ```json
 {"c":{"cd":0.5,"zd":3.8,"io":[[[27,14,13],2],[[32,33,0],6],[[4],1]],
@@ -285,6 +304,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#wind
 {"h":0,"s":1,"i":0.5,"0":{"m":[[-1,-1],[0,1]]}}
 ]}
 ```
+</details>
 
 
 
