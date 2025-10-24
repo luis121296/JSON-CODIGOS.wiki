@@ -122,4 +122,4 @@ Hard resetting via RTS pin...
 ## Instalar
 <img src="https://github.com/user-attachments/assets/a4d3830d-e01d-4af1-8788-96e862a1a5ab" 
      alt="Descripción de la imagen" 
-     width="350">
+     width="550">
