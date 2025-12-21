@@ -1,4 +1,4 @@
-## Guardar W y kWh en 1 pinza
+## ➡️ Guardar W y kWh en 1 pinza
 
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372891625579348048)
@@ -82,7 +82,7 @@
 ***
 ***
 
-## Guardar W y kWh en 2 pinzas
+## ➡️ Guardar W y kWh en 2 pinzas
 ### 🟢 Monitorizar 2 pinzas
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372889426572611584)
 * Mide kWh cada hora gracias a la acción `"50"` (PRIMER Y TERCER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
@@ -175,7 +175,7 @@
 <details>
   <summary><b>ANTERIORES<b></summary>
 
-## Guardar W y kWh en 1 pinza
+## ➡️ Guardar W y kWh en 1 pinza
 
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1 pinza sin interruptor (múltiplos de 5)
 * Únicamente el medidor. Sin interruptor.
@@ -429,7 +429,7 @@
 ***
 ***
 
-## Guardar W y kWh en 2 pinzas
+## ➡️ Guardar W y kWh en 2 pinzas
 
 ### 🟢 Monitorizar 2 pinzas sin interruptor (múltiplos de 5)
 * Únicamente el medidor. Sin interruptor.
