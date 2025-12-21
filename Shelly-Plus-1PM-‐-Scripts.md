@@ -1,4 +1,4 @@
-## Controlar 1 interruptor
+## ➡️ Controlar 1 interruptor
 ### 🟢 Cargado en relé
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1345157766251024415)
 * Interruptor externo.
