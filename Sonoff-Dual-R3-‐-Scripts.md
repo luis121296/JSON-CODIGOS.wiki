@@ -356,6 +356,7 @@ https://github.com/RavenSystem/esp-homekit-devices/wiki/Sonoff-Dual-R3-v1.6#2-sw
 ## ➡️ Extractor con 2 velocidades
 
 ### 🟢 Ajustado por mi
+* Extractor con 2 velocidades que mide el consumo (W) y el tiempo activo de cada una de ellas.
 
 <details>
   <summary><b>👉 Script<b></summary>
