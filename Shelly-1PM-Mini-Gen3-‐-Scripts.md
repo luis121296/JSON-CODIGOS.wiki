@@ -1,4 +1,4 @@
-## Controlar 1 interruptor
+## ➡️ Controlar 1 interruptor
 ### 🟢 Interruptor para 1 luz - con límites intensidad, tensión y potencia
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1382298076848455750)
 * Interruptor externo.
