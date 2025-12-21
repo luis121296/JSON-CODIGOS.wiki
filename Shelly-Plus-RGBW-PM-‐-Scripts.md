@@ -1,4 +1,4 @@
-## Controlar leds
+## ➡️ Controlar leds
 ### 🟢 4 tiras led independientes con interruptores
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1413522314288431235)
 * 4 tiras led independientes
@@ -79,6 +79,3 @@
 
 
 ***
-
-
-
