@@ -4,7 +4,9 @@
 * Protegidos contra sobretensión de 255 V `"v":255`. A veces, con 250, detecta obstrucción.
 * Incluida parada virtual, es decir, pulsar mientras está en movimiento para parar la persiana (`,"vs":1` después `{"t":45`).
 * Apertura: 15.3s `"o":15.3`.
+  * S2 y L Out 2: Apertura.
 * Cierre: 15.3s `"c":15.3`.
+  * S1 y L Out 1: Cierre.
 
 <details>
   <summary><b>👉 Script<b></summary>
@@ -32,7 +34,7 @@
 "4":{"r":[[14,0,0.2,4,3],[27,0,0,4,3]]},
 "8":{"m":[[0,101]]},
 "f0":[[32,0]],"f1":[[33,0]],"f2":[[32],[33]]
-,"es":[{"t":75,"nm":"Apertura","h":2,"n":4},{"t":75,"nm":"Cierre","h":2,"n":4}]},
+,"es":[{"t":75,"nm":"Cierre","h":2,"n":4},{"t":75,"nm":"Apertura","h":2,"n":4}]},
 {"t":80,"h":0,"ks":2,"n":23,"dt":[4,2],"l":[0,4000],"ff":-0.00002072839583,"tg":[3,2],"y0":[{"v":220,"r":1,"m":[[1,-1]]}]},
 {"t":80,"h":0,"ks":2,"n":23,"dt":[3,0],"l":[0,20],"ff":0.000006227813415,"fo":-0.0025,"tg":[3,1],"y0":[{"v":1,"r":1,"m":[[1,-1]]}]},
 {"t":80,"h":0,"ks":2,"n":23,"dt":[4,2],"l":[0,4000],"ff":-0.00002072839583,"tg":[2,2],"y0":[{"v":220,"r":1,"m":[[1,-1]]}]},
