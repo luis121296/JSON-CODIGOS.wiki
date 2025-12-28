@@ -22,6 +22,10 @@
 [Shelly Plus 1PM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-1PM-%E2%80%90-Conectar-e-instalar)  
 [Shelly Plus 1PM ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-1PM-%E2%80%90-Scripts)
 
+**Shelly Plus 2PM**  
+[Shelly Plus 2PM ‐ Conectar e instalar]()  
+[Shelly Plus 2PM ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-2PM-%E2%80%90-Scripts)
+
 **Shelly Plus RGBW PM**  
 [Shelly Plus RGBW PM ‐ Conectar e instalar](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-RGBW-PM-%E2%80%90-Conectar-e-instalar)  
 [Shelly Plus RGBW PM ‐ Scripts](https://github.com/luis121296/JSON-CODIGOS/wiki/Shelly-Plus-RGBW-PM-%E2%80%90-Scripts)
