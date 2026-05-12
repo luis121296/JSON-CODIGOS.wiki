@@ -3,7 +3,7 @@
 ### 🟢 Monitorizar 1 pinza - muestra sólo 1
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372891625579348048)
 * Mide kWh cada hora gracias a la acción `"50"` (PRIMER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
-* Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
+* Mide W cada en los múltiplos de 10 gracias a la acción `"49"` (SEGUNDO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en cualquier pinza.
 
 <details>
@@ -13,17 +13,11 @@
 {"c":{"n":"Medidor X","io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
 [49,-1,0],
-[49,-1,5],
 [49,-1,10],
-[49,-1,15],
 [49,-1,20],
-[49,-1,25],
 [49,-1,30],
-[49,-1,35],
 [49,-1,40],
-[49,-1,45],
-[49,-1,50],
-[49,-1,55]
+[49,-1,50]
 ],"50":{"m":[[3],[2]]},"49":{"m":[[4]]}},"a":[
 {"t":5,"es":[
 {"t":75,"nm":"Pinza 1","n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[5,1],[5,-1]]}},{"v":4200}]},
@@ -44,17 +38,11 @@
 {"c":{"n":"Medidor X","io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
 [49,-1,0],
-[49,-1,5],
 [49,-1,10],
-[49,-1,15],
 [49,-1,20],
-[49,-1,25],
 [49,-1,30],
-[49,-1,35],
 [49,-1,40],
-[49,-1,45],
-[49,-1,50],
-[49,-1,55]
+[49,-1,50]
 ],"50":{"m":[[3],[2]]},"49":{"m":[[4]]}},"a":[
 {"t":5,"es":[
 {"t":75,"nm":"Pinza 1","n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[5,1],[5,-1]]}},{"v":4200}]},
@@ -86,7 +74,7 @@
 ### 🟢 Monitorizar 2 pinzas
 [ENLACE DISCORD](https://discord.com/channels/594630635696553994/916674816852000838/1372889426572611584)
 * Mide kWh cada hora gracias a la acción `"50"` (PRIMER Y TERCER `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 200 lecturas (`"h":[ , ,2]`) o hasta que se reinicie el relé.
-* Mide W cada en los múltiplos de 5 gracias a la acción `"49"` (SEGUNDO Y CUARTO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
+* Mide W cada en los múltiplos de 10 gracias a la acción `"49"` (SEGUNDO Y CUARTO `"t":95` ([servicios](https://github.com/RavenSystem/esp-homekit-devices/wiki/power-monitor#service-characteristics))). Guarda en memoria las últimas 1000 lecturas (`"h":[ , ,10]`).
 * Aviso de sobrepotencia a 4.200 W (`"v":4200`) durante 10 segundos (`"i":10`) en cualquier pinza.
 
 <details>
@@ -96,17 +84,11 @@
 {"c":{"n":"Medidor X","io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
 [49,-1,0],
-[49,-1,5],
 [49,-1,10],
-[49,-1,15],
 [49,-1,20],
-[49,-1,25],
 [49,-1,30],
-[49,-1,35],
 [49,-1,40],
-[49,-1,45],
-[49,-1,50],
-[49,-1,55]
+[49,-1,50]
 ],"50":{"m":[[3],[2],[6],[5]]},"49":{"m":[[4],[7]]}},"a":[
 {"t":5,"es":[
 {"t":75,"nm":"Pinza 1","cd":2,"n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[8,1],[8,-1]]}},{"v":4200}]},
@@ -130,17 +112,11 @@
 {"c":{"n":"Medidor X","io":[[[15,2],2],[[4],6]],"tz":"CET-1CEST-2,M3.5.0/2,M10.5.0/3","l":2,"i":0,"b":[[4,5]],"ic":[[14,12,400]],"tt":[
 [50,-1,0],
 [49,-1,0],
-[49,-1,5],
 [49,-1,10],
-[49,-1,15],
 [49,-1,20],
-[49,-1,25],
 [49,-1,30],
-[49,-1,35],
 [49,-1,40],
-[49,-1,45],
-[49,-1,50],
-[49,-1,55]
+[49,-1,50]
 ],"50":{"m":[[3],[2],[6],[5]]},"49":{"m":[[4],[7]]}},"a":[
 {"t":5,"es":[
 {"t":75,"nm":"Pinza 1","cd":2,"n":2,"dt":[0,56],"vf":0.0000382602,"vo":-0.068,"cf":0.0000119088392,"co":-0.017,"pf":0.00768009,"y2":[{"v":-10000,"r":1,"0":{"m":[[8,1],[8,-1]]}},{"v":4200}]},
